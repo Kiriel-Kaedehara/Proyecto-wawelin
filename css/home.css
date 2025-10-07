@@ -1,0 +1,29 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-color: black;
+}
+
+.bienvenida {
+    font-family: 'Creepster', cursive;
+    text-align: center;
+    color: white;
+    background-color: black;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 10px 0;
+}
+
+#linterna {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 999;
+    background: radial-gradient(circle 100px at 50% 50%, rgba(255, 255, 255, 0.3), transparent 150px);
+    mix-blend-mode: screen;
+}
