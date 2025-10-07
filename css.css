@@ -1,0 +1,66 @@
+body{
+    background-color: black;
+}
+#login {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* Centra el div */
+  width: 305px; /* tamaño fijo para que parezca cuadrado */
+  padding: 20px;
+  border: 2px solid #a37700;
+  border-radius: 15px;
+  background-color: rgba(31, 21, 0, 0.85); /* fondo semitransparente */
+  box-shadow: 0 0 20px #a37700;
+  text-align: center;
+  color: #b5b5b5;
+}
+
+#login h2 {
+  margin-bottom: 20px;
+  text-decoration: underline;
+  text-shadow: 2px 2px 5px #a37700;
+}
+
+#btn-enviar {
+  background-color: rgba(163, 119, 0, 0.126); 
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: none;
+}
+
+#btn-enviar:hover {
+  background-color: rgba(163, 119, 0, 0.9); /* más intenso al pasar el cursor */
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgb(163, 92, 0);
+}
+
+/* NUEVO CSS PARA ALINEAR LABEL E INPUT */
+#login form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* espacio entre filas */
+}
+
+#login form .fila {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#login form label {
+  width: 90px; /* ancho fijo para alinear todos los labels */
+  text-align: left;
+}
+
+#login form input[type="text"],
+#login form input[type="password"] {
+  flex: 1;
+  padding: 5px 8px;
+}
